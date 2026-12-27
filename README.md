@@ -27,3 +27,6 @@ Active Directory Users and Computers (ADUC), identity lifecycle (joiner/mover), 
 
 ## Evidence
 This public repository publishes case-study documentation. Screenshot evidence is stored in the training archives and, for Ticket 010, embedded in its linked Notion case study. Review all screenshots for exposed credentials before public sharing. See [DISCLAIMER.md](DISCLAIMER.md).
+
+
+| 011 | ALI-6312 | Suspicious inbox forwarding rule / mailbox investigation | Escalated; rule deleted and HR notified; sanitized case study; simulator feedback documented |
