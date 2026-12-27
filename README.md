@@ -2,7 +2,7 @@
 
 > **Simulation disclosure:** These are hands-on service desk simulator exercises, not production incidents or paid IT support employment.
 
-Nine documented training tickets demonstrate structured troubleshooting, account provisioning, VPN and network support, and evidence-based verification.
+Ten documented training tickets demonstrate structured troubleshooting, account provisioning, VPN and network support, and evidence-based verification.
 
 ## Service Desk Tickets
 
@@ -17,12 +17,13 @@ Nine documented training tickets demonstrate structured troubleshooting, account
 | 007 | INC0012870 | Printer / print server outage | [Read](Service-Desk-Tickets/Ticket-007/README.md) |
 | 008 | INC0012860 | AD department transfer | [Read](Service-Desk-Tickets/Ticket-008/README.md) |
 | 009 | INC8503185 | New hire AD provisioning | [Read](Service-Desk-Tickets/Ticket-009/README.md) |
+| 010 | INC969901 | Employee promotion / IAM Management access | [Read](Service-Desk-Tickets/Ticket-010/README.md) |
 
 ## Core Skills
-Active Directory Users and Computers (ADUC), identity lifecycle, group-based access, least privilege, VPN, DNS, switch troubleshooting, PXE imaging, Windows support, print servers, ticket documentation.
+Active Directory Users and Computers (ADUC), identity lifecycle (joiner/mover), group-based access, RBAC, least privilege, authorization verification, VPN, DNS, switch troubleshooting, PXE imaging, Windows support, print servers, ticket documentation.
 
 ## Full Case Studies
 [Notion — IT Service Desk Practical Training Portfolio](https://app.notion.com/p/428e77dae5e0814eb930c1e1b47752d7)
 
 ## Evidence
-This repository initially publishes documentation only. Screenshots are stored in the original training archives and will be added after review for exposed temporary credentials. See [DISCLAIMER.md](DISCLAIMER.md).
+This public repository publishes case-study documentation. Screenshot evidence is stored in the training archives and, for Ticket 010, embedded in its linked Notion case study. Review all screenshots for exposed credentials before public sharing. See [DISCLAIMER.md](DISCLAIMER.md).
